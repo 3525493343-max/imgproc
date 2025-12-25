@@ -1,38 +1,22 @@
 # imgproc
 
 #### 介绍
-第三组程序大作业
+第三组程序设计期末大作业（BMP 图像处理工具）
 
 #### 软件架构
-软件架构说明
-
-
-#### 安装教程
-
-1.  x
-2.  xxxx
-3.  xxxx
+- 成员1：项目负责人 + BMP 读写
+- 成员2：贾阳东（图像缩放模块，最近邻缩放已完成）
+- 成员3：图像旋转
+- 成员4：镜像 + 命令行解析
 
 #### 使用说明
+支持以下操作：
+- 缩放：`imgproc -z -m n/l/c <percent> input.bmp output.bmp`
+- 旋转：`imgproc -r <degree> input.bmp output.bmp`
+- 镜像：`imgproc -m -h/-v input.bmp output.bmp`
 
-1. 可以实现图像的缩放
-2.旋转
-3.镜像
-
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
+成员2当前进度：
+- 最近邻插值缩放已完成 `scale_nearest()`
+- 统一接口已添加 `scale.h`
+- 缩放模块单元测试已就绪 `test_scale.c`
+- 其它算法（双线性/三次立方）待完成
